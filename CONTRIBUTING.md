@@ -15,4 +15,4 @@ Repository-specific notes:
   weights or secrets. The [`.gitignore`](./.gitignore) blocks the common cases; it is a
   safety net, not permission.
 
-Licensing: `CC0-1.0` (factual metadata) / `CC-BY-SA-4.0` (creative recipes and curation); see [LICENSE.md](LICENSE.md). Sign every commit off under the DCO (`git commit -s`).
+Licensing: `CC0-1.0` (factual metadata) / `CC-BY-SA-4.0` (creative recipes and curation); see [LICENSE.md](LICENSE.md). External contributors sign every commit off under the DCO (`git commit -s`); commits that AI agents prepare under the project owner's account carry no sign-off and keep their `Co-Authored-By` provenance (owner decision of 2026-11-30, see the umbrella guide).
